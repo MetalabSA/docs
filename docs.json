@@ -1,0 +1,163 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Creativa Labs Cabina",
+  "theme": "palm",
+  "colors": {
+    "primary": "#135bec",
+    "light": "#6b9fff",
+    "dark": "#0a3d9e"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/MetalabSA/creativa-labs-cabina"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/MetalabSA/creativa-labs-cabina"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/business-models",
+              "concepts/multi-tier-system",
+              "concepts/credit-system",
+              "concepts/events"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "User Guides",
+        "groups": [
+          {
+            "group": "For End Users",
+            "pages": [
+              "guides/user/getting-started",
+              "guides/user/purchasing-credits",
+              "guides/user/generating-photos",
+              "guides/user/gallery"
+            ]
+          },
+          {
+            "group": "For Partners",
+            "pages": [
+              "guides/partner/onboarding",
+              "guides/partner/creating-events",
+              "guides/partner/managing-credits",
+              "guides/partner/white-label"
+            ]
+          },
+          {
+            "group": "For Event Organizers",
+            "pages": [
+              "guides/organizer/event-setup",
+              "guides/organizer/configuring-styles",
+              "guides/organizer/qr-codes",
+              "guides/organizer/live-gallery"
+            ]
+          },
+          {
+            "group": "For Administrators",
+            "pages": [
+              "guides/admin/master-dashboard",
+              "guides/admin/managing-partners",
+              "guides/admin/analytics",
+              "guides/admin/style-management"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "AI Generation",
+            "pages": [
+              "features/ai-styles",
+              "features/style-categories",
+              "features/image-processing"
+            ]
+          },
+          {
+            "group": "Event Management",
+            "pages": [
+              "features/event-creation",
+              "features/event-configuration",
+              "features/guest-experience",
+              "features/event-gallery"
+            ]
+          },
+          {
+            "group": "Dashboards",
+            "pages": [
+              "features/master-dashboard",
+              "features/partner-dashboard",
+              "features/client-dashboard"
+            ]
+          },
+          {
+            "group": "Monetization",
+            "pages": [
+              "features/credit-packs",
+              "features/payment-integration",
+              "features/pricing-tiers"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Technical",
+        "groups": [
+          {
+            "group": "Setup & Deployment",
+            "pages": [
+              "technical/installation",
+              "technical/environment-variables",
+              "technical/deployment"
+            ]
+          },
+          {
+            "group": "Database",
+            "pages": [
+              "technical/database-schema",
+              "technical/migrations",
+              "technical/rls-policies"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api/edge-functions",
+              "api/cabina-vision",
+              "api/payment-webhook"
+            ]
+          },
+          {
+            "group": "Integration",
+            "pages": [
+              "technical/supabase-integration",
+              "technical/mercadopago-integration",
+              "technical/ai-model-integration"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
